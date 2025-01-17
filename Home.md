@@ -4,4 +4,4 @@ This Wiki is currently **🚧 Under Construction, 🚧** but if you'd like to ch
 
 ## Sections:
 
-[Wiki:LURKframework](https://github/zeropointnothing/whatlurkswithin/wiki/LURKframework)
+[Wiki:LURKframework](https://github.com/zeropointnothing/whatlurkswithin/wiki/LURKframework)
