@@ -50,12 +50,12 @@ manager = Manager('save.dat')
 
 ### (property) characters
 
-The `characters` property is a list that contains all of the Character classes (see [Wiki:LURKframework/Characters](##Character) the Manager is aware of.
+The `characters` property is a list that contains all of the Character classes (see [Wiki:LURKframework/Characters](#Character) the Manager is aware of.
 
 ### (property) persistent
 
 The `persistent` property is a special dictionary that can be used to set persistent variables.
 
-Within the game loop (see [Wiki:LURKframework/Main/Game Loop](###5._Game_Loop)), every Chapter class (see [Wiki:LURKframework/Chapter](##Chapter)) is initialized separately. Because of this, they each contain their own context and variables. However, each Chapter is also passed the Manager instance, allowing them to all access the same data stored in the `persistent` property.
+Within the game loop (see [Wiki:LURKframework/Main/Game Loop](#5-Game-Loop)), every Chapter class (see [Wiki:LURKframework/Chapter](#Chapter)) is initialized separately. Because of this, they each contain their own context and variables. However, each Chapter is also passed the Manager instance, allowing them to all access the same data stored in the `persistent` property.
 
 Additionally, persistent data is saved to disk, allowing these variables to be reloaded with the rest of the game on game load.
